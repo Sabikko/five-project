@@ -1,0 +1,13 @@
+:root {
+  --font-weight: 400;
+  --fw-small-title: 500;
+  --fw-medium-title: 600;
+  --fw-large-title: 700;
+  --accent-color-text: #FFD723;
+  --color-title: #4D533C;
+  --color-text: #21384299;
+  --color-button-link: #D4D6D4;
+  --color-footer-text: #B6C197;
+  --color-right-text: #B5C096;
+  --color-footer-border: #5D6544;
+}
